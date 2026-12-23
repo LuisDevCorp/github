@@ -1,0 +1,52 @@
+/* 'o-color-1': #bedb39,
+      'o-color-2': #2c3e50,
+      'o-color-3': #f2f2f2,
+      'o-color-4': #ffffff,
+      'o-color-5': #181818, */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --main: #bedb39;
+  --color-font: #f2f2f2;
+  --font: 'Montserrat', 'Sans-serif';
+  --o-color-1: #bedb39;
+  --o-color-1-hover: rgba(190, 219, 57, 0.95);
+  --o-color-2: #2c3e50;
+  --o-color-3: #f2f2f2;
+  --o-color-4: #ffffff;
+  --o-color-5: #181818;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  box-sizing: inherit;
+}
+
+body {
+  background: #181818;
+  font-family: var(--font);
+}
+
+:where(h1, h2, h3) {
+  color: var(--color-font);
+}
+
+a {
+  display: inline-block;
+  color: var(--o-color-4);
+  text-decoration: none;
+  background: var(--main);
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: 0.3s ease;
+
+  &:hover {
+    color: var(--o-color-3);
+    background: var(--o-color-1-hover);
+  }
+}
